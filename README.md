@@ -1,7 +1,6 @@
 # Hi, I'm Hafiz Muhammad Irshad 👋
 
 **Full Stack & AI Engineer**  
-📍 Lahore, Pakistan
 
 I have 4+ years of software experience building web and mobile products, with a focus on reliable, user-friendly solutions for real business needs.
 
